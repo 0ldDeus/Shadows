@@ -1,0 +1,61 @@
+ 
+/*Стилизовал тень для блока, указал цвет и плотность тени*/ 
+.bs{
+    box-shadow: 20px 15px 7px rgba(0,0,7.07);
+    width: 200px;
+    height: 200px;
+    background-color: antiquewhite;
+    margin-bottom: 50px;
+}
+
+/*Стилизовал тень для блока, указал цвет и плотность тени*/ 
+.bs1{
+    box-shadow: 20px 50px 7px rgba(365,12,84,5.88 );
+    width: 200px;
+    height: 200px;
+    background-color: black;
+    margin-bottom: 50px;
+}
+
+/*Стилизовал тень для заголовка, указал цвет и плотность тени*/ 
+.Кот{
+    text-shadow: 5px 10px 15px rgba(29,03,02,2.3);
+}
+
+
+/*Стилизовал тень для заголовка, указал цвет и плотность тени*/ 
+.Котенок{
+    text-shadow: 15px 10px 5px rgba(2025,9,4,3.3);
+}
+
+
+/*Стилизовал линейный градиент для блока, указал цвет и направление*/ 
+.lg{
+    background: linear-gradient(to left, red, orange, yellow);
+    width: 200px;
+    height: 200px;
+    margin-bottom: 10px;
+}
+
+/*Стилизовал линейный градиент для блока, указал цвет и направление*/ 
+.lg1{
+    background: linear-gradient(to bottom, crimson, red, pink);
+    width: 200px;
+    height: 200px;
+    margin-bottom: 10px;
+}
+
+/*Стилизовал линейный градиент для блока, указал цвет и направление*/ 
+.lg2{
+    background: linear-gradient(45deg, black, gray, white);
+    width: 200px;
+    height: 200px;
+    margin-bottom: 20px;
+}
+
+/*Стилизовал радиальный градиент для блока, указал цвет и форму*/ 
+.rg{
+background: radial-gradient(ellipse at center, violet, indigo, blue,green, yellow, orange, red);
+width: 200px;
+height: 200px;
+}
